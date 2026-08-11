@@ -1,0 +1,6 @@
+numpy>=1.26
+torch>=2.2
+pandas>=2.2
+pytest>=8.0
+# for real ACDC:
+# nibabel>=5.2
